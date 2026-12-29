@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/marquee_colors.dart';
 import '../theme/marquee_text.dart';
-import 'brand_paths.g.dart';
 
 /// How much of the ticket's detail to draw (docs/DESIGN.md §7).
 enum MarkDetail { full, small, tiny }
